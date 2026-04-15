@@ -1,0 +1,15 @@
+{
+    "id": "09b83dd0-25a7-43a9-8dd1-e41c4271a3b5",
+    "type": "CustomNode",
+    "position": {
+        "x": 100,
+        "y": 300
+    },
+    "node_name": "start_marker",
+    "node_nature": "MARKER",
+    "node_type": "MARKER",
+    "module_path": "sdk.psense.node.marker",
+    "class_name": "Marker",
+    "node_config": {},
+    "label": "start_marker"
+}
